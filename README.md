@@ -1,42 +1,51 @@
 # Public Health Mapping
 
-## Project overview
+**Mapeamento da saúde pública**
 
-Geographic distribution of health demand and capacity.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
-
-Where do service capacity and population needs diverge?
-
-## Objectives and proposed methodology
-
-Combine facility and population data with geographic access measures.
-
-## Data and evidence
-
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
-
-## Repository structure
-
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
 
 ---
 
-## Historical project documentation
+## English
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Project status:** Documented scope · implementation and reproduction pending verification.
 
-# public-health-mapping
-Georreferenciamento das demandas e capacidades do sistema público de saúde para detectar desequilíbrios e propor realocação de equipamentos e equipes.
+### Research or development question
+
+Where do service capacity and population needs diverge?
+
+### Proposed analytical approach
+
+Combine facility and population data with geographic access measures.
+
+### Evidence and reproducibility
+
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
+
+### Authorship and reuse
+
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
+
+---
+
+## Português
+
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
+
+### Pergunta de pesquisa ou desenvolvimento
+
+Onde a capacidade dos serviços diverge das necessidades populacionais?
+
+### Abordagem analítica proposta
+
+Combinar dados de estabelecimentos e população com medidas geográficas de acesso.
+
+### Evidências e reprodutibilidade
+
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
+
+### Autoria e reutilização
+
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
